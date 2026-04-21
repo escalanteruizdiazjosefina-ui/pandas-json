@@ -1,0 +1,146 @@
+body{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+color:#333;
+background:#f4f7f6;
+margin:0;
+padding:20px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+.page-layout{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.main-content{
+flex:3;
+min-width:300px;
+}
+
+.sidebar{
+flex:1;
+min-width:250px;
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+header{
+background:#154360;
+color:white;
+padding:2rem;
+text-align:center;
+border-radius:8px;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.author-img{
+width:100px;
+height:100px;
+border-radius:50%;
+display:block;
+margin:auto;
+}
+
+.upload-tool{
+display:flex;
+gap:10px;
+margin:15px 0;
+}
+
+input{
+flex:1;
+padding:10px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#218838;
+}
+
+/* Contenedor de imagen */
+#contenedorImagen{
+text-align:center;
+border:2px dashed #ccc;
+padding:20px;
+min-height:150px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+color:#777;
+}
+
+/* Imagen del DataFrame */
+#imagenDataframe{
+max-width:100%;
+display:none;
+margin-top:10px;
+border-radius:5px;
+}
+
+/* Contenedor de datos JSON */
+#contenedorDatos{
+margin-top:15px;
+}
+
+/* Tabla de datos */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+background:white;
+}
+
+th, td{
+padding:10px;
+border:1px solid #ccc;
+text-align:center;
+}
+
+th{
+background:#154360;
+color:white;
+}
+
+/* Responsive */
+@media(max-width:768px){
+.page-layout{
+flex-direction:column;
+}
+}

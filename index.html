@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introducción a Pandas</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Pandas: El poder de tus datos</h1>
+</header>
+
+<div class="page-layout">
+
+<main class="main-content">
+
+<div class="card">
+<h2>¿Qué es Pandas?</h2>
+
+<p>
+Pandas es la librería estándar de Python para la manipulación y análisis de datos.
+Convierte datos brutos en estructuras llamadas <strong>DataFrames</strong>.
+</p>
+</div>
+
+<div class="card">
+
+<h3>Visualiza un DataFrame</h3>
+
+<button onclick="mostrarImagen()">Mostrar DataFrame</button>
+
+<div id="contenedorImagen">
+
+<p id="textoPlaceholder">
+La imagen aparecerá aquí
+</p>
+
+<img id="imagenDataframe"
+src="dataframe.webp"
+alt="DataFrame"
+style="display:none; max-width:100%;">
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Datos en tiempo real (JSON)</h3>
+
+<button onclick="cargarDatos()">Mostrar datos de la base</button>
+
+<div id="contenedorDatos" style="margin-top:15px;">
+
+<p id="estado">
+Presiona el botón para cargar datos...
+</p>
+
+</div>
+
+</div>
+
+</main>
+
+<aside class="sidebar">
+
+<img src="WesMckinney.png" alt="Autor" class="author-img">
+
+<h3>Sobre el autor</h3>
+
+<p>
+<strong>Wes McKinney</strong> es el creador de Pandas.
+</p>
+
+<p>
+Desarrolló la librería en 2008 en
+<em>AQR Capital Management</em>.
+</p>
+
+</aside>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
